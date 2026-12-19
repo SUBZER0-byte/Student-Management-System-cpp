@@ -1,2 +1,2 @@
-# Student-Management-System---C-
+# Student-Management-System-cpp
 Project Computer Programming
